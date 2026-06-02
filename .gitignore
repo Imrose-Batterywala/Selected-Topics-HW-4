@@ -1,0 +1,66 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Datasets and local data
+hw4_realse_dataset/
+hw4_release_dataset/
+data/
+dataset/
+datasets/
+
+# Model checkpoints and training outputs
+checkpoints/
+outputs/
+runs/
+wandb/
+lightning_logs/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+
+# Generated predictions and report/build artifacts
+pred.npz
+*.npz
+inference_outputs/
+restored_images/
+report_before_hw4_rewrite.docx
+
+# Large media/archive files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+tmp/
+temp/

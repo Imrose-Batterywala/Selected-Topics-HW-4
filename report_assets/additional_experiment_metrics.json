@@ -1,0 +1,11 @@
+{
+  "accuracy": 0.9625,
+  "train_samples": 2880,
+  "val_samples": 320,
+  "rain_val": 160,
+  "snow_val": 160,
+  "rain_as_rain": 153,
+  "rain_as_snow": 7,
+  "snow_as_rain": 5,
+  "snow_as_snow": 155
+}
